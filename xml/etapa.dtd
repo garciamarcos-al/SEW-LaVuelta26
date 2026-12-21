@@ -1,0 +1,71 @@
+<!ELEMENT etapas (etapa+)>
+<!ELEMENT etapa (nombre, numero, distancia, fecha, 
+                tiempo, velocidad-media, desnivel,
+                lugar-inicio, lugar-final, tipo,
+                bibliografia+, fotos+, videos+,
+                podcasts+, punto-inicio, punto-final,
+                hitos, puntos-anonimos, 
+                clasificacion-etapa,
+                clasificacion-global,
+                clasificacion-equipos)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT distancia (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT velocidad-media (#PCDATA)>
+<!ELEMENT desnivel (#PCDATA)>
+<!ELEMENT lugar-inicio (#PCDATA)>
+<!ELEMENT lugar-final (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT bibliografia (enlace+)>
+<!ELEMENT fotos (foto+)>
+<!ELEMENT videos (video+)>
+<!ELEMENT podcasts (podcast+)>
+<!ELEMENT enlace (#PCDATA)>
+<!ELEMENT foto (#PCDATA)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT podcast (#PCDATA)>
+<!ELEMENT punto-inicio (latitud, longitud, altitud)>
+<!ELEMENT punto-final (latitud, longitud, altitud)>
+<!ELEMENT hitos (puerto-montaña*, sprint-medio,sprint-bonificacion*)>
+<!ELEMENT puerto-montaña (latitud, longitud, altitud, distancia-inicio)>
+<!ELEMENT sprint-medio (latitud, longitud, altitud, distancia-inicio)>
+<!ELEMENT sprint-bonificacion (latitud, longitud, altitud, distancia-inicio)>
+<!ELEMENT puntos-anonimos (punto*)>
+<!ELEMENT punto (nombre?,latitud,longitud, altitud, distancia-inicio)>
+<!ELEMENT clasificacion-etapa (corredor+)>
+<!ELEMENT corredor (nombre, marca, diferencia-tiempo)>
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT diferencia-tiempo (#PCDATA)>
+<!ELEMENT clasificacion-global (corredor+)>
+<!ELEMENT clasificacion-equipos (equipo+)>
+<!ELEMENT equipo (nombre, marca,diferencia-tiempo)>
+
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+<!ELEMENT distancia-inicio (#PCDATA)>
+
+<!ATTLIST distancia 
+    unidades CDATA #REQUIRED>
+<!ATTLIST tiempo 
+    unidades CDATA #REQUIRED>
+<!ATTLIST velocidad-media 
+    unidades CDATA #REQUIRED>
+<!ATTLIST desnivel 
+    unidades CDATA #REQUIRED>
+<!ATTLIST latitud
+    unidades CDATA #REQUIRED>
+<!ATTLIST longitud 
+    unidades CDATA #REQUIRED>
+<!ATTLIST altitud 
+    unidades CDATA #REQUIRED>
+<!ATTLIST distancia-inicio 
+    unidades CDATA #REQUIRED>
+<!ATTLIST puerto-montaña
+    categoria CDATA #REQUIRED
+    bonificacion CDATA #REQUIRED>
+<!ATTLIST marca 
+    unidades CDATA #REQUIRED>
+<!ATTLIST diferencia-tiempo unidades CDATA #REQUIRED>

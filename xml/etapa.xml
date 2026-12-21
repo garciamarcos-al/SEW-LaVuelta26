@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapas SYSTEM "etapa.dtd">
+<etapas>
+<etapa>
+<nombre>Almuñecar a Loja</nombre>
+<numero>13</numero>
+<distancia unidades="km">192.8</distancia>
+<fecha>2026-09-04</fecha>
+<tiempo unidades="s">16440</tiempo>
+<velocidad-media unidades="kmh">41.08</velocidad-media>
+<desnivel unidades="m">3410</desnivel>
+<lugar-inicio>Almuñecar</lugar-inicio>
+<lugar-final>Loja</lugar-final>
+<tipo>Media montaña</tipo>
+<bibliografia>
+    <enlace>https://www.lavuelta.es/es/</enlace>
+    <enlace>https://calendariociclismo.app/perfil/la-vuelta-2026-etapa-13/</enlace>
+    <enlace>https://www.olympics.com/es/noticias/vuelta-espana-2026-etapa-13-viernes-4-septiembre-recorrido-perfil-como-ver</enlace>
+</bibliografia>
+<fotos>
+    <foto>foto1.png</foto>
+    <foto>foto2.png</foto>
+    <foto>foto3.png</foto>
+</fotos>
+<videos>
+    <video>video1.mp4</video>
+    <video>video2.mp4</video>
+    <video>video3.mp4</video>
+</videos>
+<podcasts>
+    <podcast>audio1.mp3</podcast>
+</podcasts>
+<punto-inicio>
+    <latitud unidades="decimales-grado">36.7</latitud>
+    <longitud unidades="decimales-grado">-3.6</longitud>
+    <altitud unidades="m">15</altitud>
+</punto-inicio>
+<punto-final>
+    <latitud unidades="decimales-grado">37.1</latitud>
+    <longitud unidades="decimales-grado">-4.1</longitud>
+    <altitud unidades="m">480</altitud>
+</punto-final>
+<hitos>
+    <puerto-montaña categoria="1ª" bonificacion="No">
+        <latitud unidades="decimales-grado">36.8</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">811</altitud>
+        <distancia-inicio unidades="km">31.2</distancia-inicio>
+    </puerto-montaña>
+        <puerto-montaña categoria="3ª" bonificacion="No">
+        <latitud unidades="decimales-grado">36.8</latitud>
+        <longitud unidades="decimales-grado">-3.5</longitud>
+        <altitud unidades="m">811</altitud>
+        <distancia-inicio unidades="km">83.4</distancia-inicio>
+    </puerto-montaña>
+        <puerto-montaña categoria="2ª" bonificacion="No">
+        <latitud unidades="decimales-grado">36.8</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">811</altitud>
+        <distancia-inicio unidades="km">155.4</distancia-inicio>
+    </puerto-montaña>
+    <sprint-medio>
+        <latitud unidades="decimales-grado">37.1</latitud>
+        <longitud unidades="decimales-grado">-3.8</longitud>
+        <altitud unidades="m">720</altitud>
+        <distancia-inicio unidades="km">145.0</distancia-inicio>
+    </sprint-medio>
+</hitos>
+<puntos-anonimos>
+    <punto>
+        <nombre>Salobreña</nombre>
+        <latitud unidades="decimales-grado">36.7</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">77</altitud>
+        <distancia-inicio unidades="km">12.5</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Guájar Faragüit</nombre>
+        <latitud unidades="decimales-grado">36.8</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">284</altitud>
+        <distancia-inicio unidades="km">24.1</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Venta de Cebada</nombre>
+        <latitud unidades="decimales-grado">36.9</latitud>
+        <longitud unidades="decimales-grado">-3.5</longitud>
+        <altitud unidades="m">824</altitud>
+        <distancia-inicio unidades="km">31.2</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Pinos del Valle</nombre>
+        <latitud unidades="decimales-grado">36.9</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">705</altitud>
+        <distancia-inicio unidades="km">42.0</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Lecrín</nombre>
+        <latitud unidades="decimales-grado">36.9</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">709</altitud>
+        <distancia-inicio unidades="km">48.3</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Padul</nombre>
+        <latitud unidades="decimales-grado">37.0</latitud>
+        <longitud unidades="decimales-grado">-3.6</longitud>
+        <altitud unidades="m">749</altitud>
+        <distancia-inicio unidades="km">64.8</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Vista de Sierra Nevada</nombre>
+        <latitud unidades="decimales-grado">37.0</latitud>
+        <longitud unidades="decimales-grado">-3.7</longitud>
+        <altitud unidades="m">890</altitud>
+        <distancia-inicio unidades="km">72.5</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Alto del Legionario</nombre>
+        <latitud unidades="decimales-grado">37.0</latitud>
+        <longitud unidades="decimales-grado">-3.7</longitud>
+        <altitud unidades="m">1339</altitud>
+        <distancia-inicio unidades="km">83.4</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Carretera de la Cabra</nombre>
+        <latitud unidades="decimales-grado">37.0</latitud>
+        <longitud unidades="decimales-grado">-3.8</longitud>
+        <altitud unidades="m">1080</altitud>
+        <distancia-inicio unidades="km">95.2</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Pantano de los Bermejales</nombre>
+        <latitud unidades="decimales-grado">37.0</latitud>
+        <longitud unidades="decimales-grado">-3.9</longitud>
+        <altitud unidades="m">831</altitud>
+        <distancia-inicio unidades="km">112.6</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Loreto</nombre>
+        <latitud unidades="decimales-grado">37.2</latitud>
+        <longitud unidades="decimales-grado">-4.0</longitud>
+        <altitud unidades="m">624</altitud>
+        <distancia-inicio unidades="km">134.8</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Tocón</nombre>
+        <latitud unidades="decimales-grado">37.2</latitud>
+        <longitud unidades="decimales-grado">-4.0</longitud>
+        <altitud unidades="m">559</altitud>
+        <distancia-inicio unidades="km">146.2</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Puerto de Granada</nombre>
+        <latitud unidades="decimales-grado">37.2</latitud>
+        <longitud unidades="decimales-grado">-4.0</longitud>
+        <altitud unidades="m">1034</altitud>
+        <distancia-inicio unidades="km">155.4</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Montefrío</nombre>
+        <latitud unidades="decimales-grado">37.3</latitud>
+        <longitud unidades="decimales-grado">-4.0</longitud>
+        <altitud unidades="m">834</altitud>
+        <distancia-inicio unidades="km">168.0</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Huétor Tájar</nombre>
+        <latitud unidades="decimales-grado">37.2</latitud>
+        <longitud unidades="decimales-grado">-4.0</longitud>
+        <altitud unidades="m">485</altitud>
+        <distancia-inicio unidades="km">181.5</distancia-inicio>
+    </punto>
+    <punto>
+        <nombre>Loja</nombre>
+        <latitud unidades="decimales-grado">37.2</latitud>
+        <longitud unidades="decimales-grado">-4.2</longitud>
+        <altitud unidades="m">480</altitud>
+        <distancia-inicio unidades="km">192.8</distancia-inicio>
+    </punto>
+</puntos-anonimos>
+<clasificacion-etapa>
+    <corredor>
+        <nombre>Wout van Aert</nombre>
+        <marca unidades="segundos">16440</marca>
+        <diferencia-tiempo unidades="segundos">0</diferencia-tiempo>
+    </corredor>
+    <corredor>
+        <nombre>Valentin Paret-Peintre</nombre>
+        <marca unidades="segundos">16440</marca>
+        <diferencia-tiempo unidades="segundos">0</diferencia-tiempo>
+    </corredor>
+    <corredor>
+        <nombre>Matthew Brennan</nombre>
+        <marca unidades="segundos">16464</marca>
+        <diferencia-tiempo unidades="segundos">24</diferencia-tiempo>
+    </corredor>
+</clasificacion-etapa>
+<clasificacion-global>
+    <corredor>
+        <nombre>Enric Mas</nombre>
+        <marca unidades="segundos">162531</marca>
+        <diferencia-tiempo unidades="segundos">0</diferencia-tiempo>
+    </corredor>
+    <corredor>
+        <nombre>Primož Roglič</nombre>
+        <marca unidades="segundos">162636</marca>
+        <diferencia-tiempo unidades="segundos">105</diferencia-tiempo>
+    </corredor>
+    <corredor>
+        <nombre>Felix Gall</nombre>
+        <marca unidades="segundos">162657</marca>
+        <diferencia-tiempo unidades="segundos">126</diferencia-tiempo>
+    </corredor>
+</clasificacion-global>
+<clasificacion-equipos>
+    <equipo>
+        <nombre>Decathlon CMA CGM Team</nombre>
+        <marca unidades="segundos">488541</marca>
+        <diferencia-tiempo unidades="segundos">0</diferencia-tiempo>
+    </equipo>
+    <equipo>
+        <nombre>Bahrain Victorious</nombre>
+        <marca unidades="segundos">492597</marca>
+        <diferencia-tiempo unidades="segundos">4056</diferencia-tiempo>
+    </equipo>
+    <equipo>
+        <nombre>Netcompany Ineos</nombre>
+        <marca unidades="segundos">492814</marca>
+        <diferencia-tiempo unidades="segundos">4273</diferencia-tiempo>
+    </equipo>
+</clasificacion-equipos>
+</etapa>    
+</etapas>
